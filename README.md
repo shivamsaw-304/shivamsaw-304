@@ -31,43 +31,19 @@ I like combining **technology + business + practical problem solving** to build 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
+### 🧩 Frameworks & Libraries
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+
 ### ☁️ Cloud, DevOps & Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 
-### 🤖 AI & Automation
-`OpenAI API` · `Prompt Engineering` · `LLM Integration` · `AI Workflow Automation`
----
-
-## 💻 Tech I'm Learning
-
-### Languages
-
-* ☕ Java
-* 🐍 Python
-* 🌐 HTML
-* 🎨 CSS
-* ⚡ JavaScript
-
-### Backend
-
-* Java Backend Development
-* REST APIs
-* Spring Boot
-* SQL
-* Database Design
-
-### Tools
-
-* Git & GitHub
-* VS Code
-* IntelliJ IDEA
-* MySQL
-* Postman
 
 ---
 
@@ -90,95 +66,30 @@ REST APIs
   ↓
 Backend Projects
 ```
-
-My goal is to become strong enough to build **complete backend systems independently**.
-
----
-
-## 🏗️ My Different Side
-
-Apart from technology, I have hands-on exposure to the **construction industry**.
-
-My work involves areas such as:
-
-* Labour management
-* Site supervision
-* Billing & accounts
-* Material and manpower calculations
-* Construction planning
-* Cost estimation
-
-This gives me a different perspective:
-
-> **Technology should solve real-world problems, not just exist as code.**
-
-I want to use software to automate and improve traditional business processes.
-
----
-
 ## 📚 Currently Learning
 
-* Java
-* Backend Development
-* Spring Boot
-* SQL & Databases
-* Data Structures & Algorithms
-* Git & GitHub
-* System Design fundamentals
-* Business & entrepreneurship
+![Java](https://img.shields.io/badge/Java-Learning-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-Learning-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Learning-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git_&_GitHub-Learning-F05032?style=flat-square&logo=git&logoColor=white)
+
+- ☕ **Python , Java & Object-Oriented Programming**
+- ⚙️ **Backend Development , FastAPI & Spring Boot**
+- 🗄️ **SQL, MONGO-DB ,GRAPH-SQL(CYPHER) n**
+- 🧠 **Data Structures & Algorithms**
+- 🔧 **Git & GitHub Workflows**
+- 🏗️ **System Design Fundamentals**
+- 🚀 **Business, Entrepreneurship & Product Development**
+
+**My Approach:** Learning concepts deeply, implementing them through practical projects, and continuously improving my problem-solving skills.
 
 ---
 
-## 🎯 My Goals
-
-### Short Term
-
-Build strong fundamentals in programming and backend development.
-
-### Medium Term
-
-Become a professional **Java Backend Developer** and work on production-level applications.
-
-### Long Term
-
-Build **technology-driven businesses** and combine software with my experience in traditional industries.
-
----
-
-## 📂 My Projects
-
-I'm currently building projects to improve my practical skills.
-
-| Project                        | Technology        | Status         |
-| ------------------------------ | ----------------- | -------------- |
-| Java Practice                  | Java              | 🟢 Learning    |
-| Backend APIs                   | Java, Spring Boot | 🟡 In Progress |
-| Database Projects              | MySQL, SQL        | 🟡 In Progress |
-| Real-world Automation Projects | Java / Backend    | 🔵 Planned     |
-| CRUD - APIs                    | JS/ Java /Backend | 🟢 Learning    |
-------------------------------------------------------------------------
 
 
-## 🔥 My Philosophy
 
-> **Learn → Build → Break → Fix → Improve → Repeat**
 
-I believe the fastest way to become good at technology is to **build real things consistently**.
 
----
 
-## 🤝 Let's Connect
 
-I'm always interested in connecting with people interested in:
 
-* Software Development
-* Backend Engineering
-* Java
-* Startups
-* Business
-* Construction Technology
-* Automation
-
-### ⭐ Thanks for visiting my profile!
-
-**Keep Building. Keep Learning. Keep Improving.**
