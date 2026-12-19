@@ -68,10 +68,10 @@ Backend Projects
 ```
 ## 📚 Currently Learning
 
-![Java](https://img.shields.io/badge/Java-Learning-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+<!-- ![Java](https://img.shields.io/badge/Java-Learning-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-Learning-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-Learning-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git_&_GitHub-Learning-F05032?style=flat-square&logo=git&logoColor=white)
+![Git](https://img.shields.io/badge/Git_&_GitHub-Learning-F05032?style=flat-square&logo=git&logoColor=white) -->
 
 - ☕ **Python , Java & Object-Oriented Programming**
 - ⚙️ **Backend Development , FastAPI & Spring Boot**
